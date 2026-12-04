@@ -12,7 +12,7 @@
  "tax-personal": {
   "dir": "tax-personal",
   "name": "加拿大个人税",
-  "ver": "70f6fa868883"
+  "ver": "c7b645b97be3"
  },
  "tax-corporate": {
   "dir": "tax-corporate",
